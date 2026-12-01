@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget de 3 celdas de ancho por 1 de alto (3 celdas = 70*3-30 = 180 dp; 1 celda = 40 dp). Se puede estrechar a 2. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_description"
+    android:initialLayout="@layout/widget_radio"
+    android:minWidth="180dp"
+    android:minHeight="40dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="40dp"
+    android:maxResizeHeight="40dp"
+    android:resizeMode="horizontal"
+    android:targetCellWidth="3"
+    android:targetCellHeight="1"
+    android:previewLayout="@layout/widget_radio"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />

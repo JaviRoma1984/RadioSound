@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RadioSound</string>
+    <string name="widget_description">Logo, nombre y mandos: emisora anterior, play/pausa, siguiente y favorita (3×1)</string>
+    <!-- Nombre del canal de la notificacion del reproductor (lo usa Media3). -->
+    <string name="default_notification_channel_name">Reproducción</string>
+</resources>
