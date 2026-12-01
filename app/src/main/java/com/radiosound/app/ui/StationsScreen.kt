@@ -245,7 +245,9 @@ fun StationsScreen(
                 },
             )
         } else {
-            val queue = remember(visible) { visible.map { it.id } }
+            // La lista de siguiente / anterior es la del filtro elegido (Todas, Música...), NO la de la busqueda: buscar es solo
+            // una forma de encontrar una emisora, y con una busqueda de un resultado «siguiente» no tendria adonde ir.
+            val queue = remember(catalog, favs, current) { StationList.visible(catalog, favs, current, "").map { it.id } }
             LazyColumn(Modifier.fillMaxSize(), state = listState) {
                 items(visible, key = { it.id }) { s ->
                     val isCurrent = ui.stationId == s.id

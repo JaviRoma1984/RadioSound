@@ -25,8 +25,8 @@ La pestaña **Emisoras** lista 42 emisoras con su **logo** y su **nombre** (y, d
   lista la pone en pantalla, en el centro; también al abrir la app con la última emisora. Si ya se ve entera, no se mueve.
 
 ### Siguiente / anterior
-La lista que estabas viendo (con su filtro y su búsqueda) es la «lista de reproducción»: **siguiente / anterior pasan de emisora en
-emisora**, y al llegar al final se da la vuelta. Vale igual en la app, el widget, la notificación, los auriculares y el coche.
+La lista que estabas viendo (con su filtro: Todas, Favoritas, Música…; la búsqueda no cuenta, es solo una forma de encontrar la emisora)
+es la «lista de reproducción»: **siguiente / anterior pasan de emisora en emisora**, y al llegar al final se da la vuelta. Vale igual en la app, el widget, la notificación, los auriculares y el coche.
 
 ### Si una emisora se corta
 Se reintenta sola (misma dirección y luego las otras que tenga la emisora, con pausas crecientes). Si no hay manera, se pone en pausa y
@@ -131,7 +131,7 @@ tools/                   descargar_logos.py, comprobar_emisoras.py
 | F4b | Siguiente / anterior pasan de emisora (app, widget, notificación, auriculares) | 🟡 |
 | F5 | Mini reproductor, pantalla «Sonando», notificación, seguir con la pantalla apagada, retomar la última lista | 🟡 |
 | F5b | Canción que anuncia la emisora (ICY) en mini reproductor, «Sonando», widget, notificación y coche | 🟡 |
-| F6 | Widget 3×1: logo, nombre, lo que suena, anterior · play/pausa · siguiente · corazón | 🟡 |
+| F6 | Widget 3×1: logo, nombre, lo que suena, anterior · play/pausa · siguiente · corazón (probado en el escritorio el 01-12-2026: play/pausa, siguiente, anterior, corazón y logo responden) | 🟡 |
 | F6b | Botón Minimizar, en el color de la combinación elegida (la app se va y queda el escritorio con el widget) | 🟡 |
 | F7 | Ecualizador por estilos de música | 🟡 |
 | F8 | Colores de IntCom (8 combinaciones) + transparencia de la app y del widget | 🟡 |
