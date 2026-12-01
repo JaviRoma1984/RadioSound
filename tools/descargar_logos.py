@@ -52,6 +52,8 @@ FUENTES = {
     "cadena-100": ["https://www.cadena100.es/estaticos/apple-touch-icon-192x192.png"],
     "europa-fm": [ATRES.format("europafm")],
     "kiss-fm": ["https://www.kissfm.es/wp-content/uploads/2024/10/Logo-KISS-FM_Negativo-Color.png", commons("Logo KISS FM 2023.jpg")],
+    "hit-fm": ["https://www.hitfm.es/wp-content/uploads/2019/06/cropped-favicon-192x192.png",
+               "https://www.hitfm.es/wp-content/uploads/2019/06/cropped-favicon-180x180.png"],
     "rock-fm": ["https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png"],
     "m80": [commons("M80 Radio.svg"), commons("M80Logo2015.png")],
     "melodia-fm": [commons("MelodiaFM.png"), commons("MelodiaFM logo.svg")],

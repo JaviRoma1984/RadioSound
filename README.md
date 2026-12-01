@@ -15,7 +15,7 @@ escritorio, con los botones de los auriculares y del coche, y es compatible con 
 ## Cómo se usa
 
 ### Emisoras
-La pestaña **Emisoras** lista 42 emisoras con su **logo** y su **nombre** (y, debajo, de dónde son y de qué tipo). Se toca una y suena.
+La pestaña **Emisoras** lista 43 emisoras con su **logo** y su **nombre** (y, debajo, de dónde son y de qué tipo). Se toca una y suena.
 - **Buscar**: el cuadro de arriba filtra por nombre o ámbito, sin importar mayúsculas ni tildes («melodia» encuentra «Melodía FM»).
 - **Filtros** (rayita de botones): *Todas · Favoritas · Noticias · Música · Deportes · Autonómicas*.
 - **Favoritas ♡**: cada emisora tiene un **corazón hueco**; al pulsarlo pasa a favorita (corazón relleno) y sube a la **cabeza de la
@@ -55,9 +55,9 @@ aplica su ajuste; las 5 bandas se pueden retocar a mano. Usa el ecualizador de A
 Pestaña **Colores**: las 8 combinaciones de IntCom (Claro, Oscuro, Rosa, Blanco y manzana, Blanco y naranja, Blanco y morado, Rojo y negro,
 Lima y negro), para la app y el widget, y dos barras con bolita (0 % = opaco): transparencia de la app y del widget.
 
-## Emisoras incluidas (42)
+## Emisoras incluidas (43)
 
-Nacionales: Cadena SER, COPE, Onda Cero, Radio Nacional (RNE), esRadio, LOS40, Cadena Dial, Cadena 100, Europa FM, Kiss FM, Rock FM, M80 Radio,
+Nacionales: Cadena SER, COPE, Onda Cero, Radio Nacional (RNE), esRadio, LOS40, Cadena Dial, Cadena 100, Europa FM, Kiss FM, Hit FM, Rock FM, M80 Radio,
 Melodía FM, Radio Marca, LOS40 Classic, LOS40 Dance, LOS40 Urban, Dial Latino, Megastar FM, Radiolé, Radio 3, Radio Clásica, Radio 5 Todo
 Noticias, Radio Exterior de España. Autonómicas: RAC1, RAC105, Catalunya Ràdio, Catalunya Informació, Catalunya Música, Flaix FM, Flaixbac
 (Cataluña); Canal Sur Radio, Radio Andalucía Información, Canal Fiesta Radio, Chocolate FM (Andalucía); Radio Euskadi, Gaztea (País Vasco);
@@ -123,7 +123,7 @@ tools/                   descargar_logos.py, comprobar_emisoras.py
 | Fase | Qué es | Estado |
 | --- | --- | --- |
 | F1 | Proyecto base (Kotlin + Compose + Media3), compila; pruebas unitarias (catálogo, logos, filtros, favoritas, búsqueda) | 🟡 |
-| F2 | Catálogo de 42 emisoras con logo y nombre; todas las direcciones comprobadas con audio real | 🟡 |
+| F2 | Catálogo de 43 emisoras con logo y nombre; todas las direcciones comprobadas con audio real | 🟡 |
 | F3 | Lista: buscar, filtros (Todas, Favoritas, Noticias, Música, Deportes, Autonómicas) | 🟡 |
 | F3b | Corazón hueco → favorita; sube a la cabeza de la lista (alfabético) | 🟡 |
 | F3c | La lista se desplaza sola y pone en pantalla la emisora que suena (centrada) | 🟡 |

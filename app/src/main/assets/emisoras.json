@@ -22,6 +22,8 @@
      "streams": ["https://atres-live.europafm.com/live/europafm/master.m3u8"]},
     {"id": "kiss-fm", "nombre": "Kiss FM", "tipo": "musica", "ambito": "Nacional", "web": "https://www.kissfm.es",
      "streams": ["https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3"]},
+    {"id": "hit-fm", "nombre": "Hit FM", "tipo": "musica", "ambito": "Nacional", "web": "https://www.hitfm.es",
+     "streams": ["https://hitfm.kissfmradio.cires21.com/hitfm.mp3", "http://hitfm.kissfmradio.cires21.com/hitfm.mp3"]},
     {"id": "rock-fm", "nombre": "Rock FM", "tipo": "musica", "ambito": "Nacional", "web": "https://www.rockfm.fm",
      "streams": ["https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3"]},
     {"id": "m80", "nombre": "M80 Radio", "tipo": "musica", "ambito": "Nacional", "web": "https://m80radio.com",

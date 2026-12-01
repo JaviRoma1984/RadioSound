@@ -53,7 +53,7 @@ class StationsTest {
     @Test
     fun `estan las emisoras mas conocidas`() {
         val nombres = catalog.map { it.name }
-        listOf("Cadena SER", "COPE", "Onda Cero", "LOS40", "Cadena Dial", "Dial Latino", "Cadena 100", "Europa FM", "Kiss FM", "Rock FM", "M80 Radio", "Melodía FM", "Radio Marca", "RAC1", "Catalunya Ràdio", "Canal Sur Radio")
+        listOf("Cadena SER", "COPE", "Onda Cero", "LOS40", "Cadena Dial", "Dial Latino", "Cadena 100", "Europa FM", "Kiss FM", "Hit FM", "Rock FM", "M80 Radio", "Melodía FM", "Radio Marca", "RAC1", "Catalunya Ràdio", "Canal Sur Radio")
             .forEach { assertTrue("falta $it", it in nombres) }
     }
 
